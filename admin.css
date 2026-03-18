@@ -1,0 +1,136 @@
+body {
+    background: #0b0b0b;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+#admin-login-wrap {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#login-box {
+    width: 320px;
+    background: #151515;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+#login-box h2 {
+    margin-bottom: 20px;
+}
+
+#login-box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: none;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+#error-box {
+    color: #ff6b6b;
+    margin-top: 10px;
+}
+
+#admin-container {
+    padding: 30px;
+}
+
+#admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+#admin-stats {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+.stat-box,
+.panel-section {
+    background: #151515;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.stat-box {
+    min-width: 180px;
+}
+
+.stat-box p {
+    font-size: 28px;
+    margin-top: 10px;
+}
+
+.panel-section {
+    margin-bottom: 24px;
+}
+
+button {
+    background: #222;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #333;
+}
+
+.admin-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #222;
+}
+
+.admin-row:last-child {
+    border-bottom: none;
+}
+
+.admin-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.log-text {
+    max-width: 100%;
+    word-break: break-word;
+}
+
+.image-log-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.image-card {
+    background: #101010;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.image-card img {
+    width: 100%;
+    max-height: 220px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin-top: 10px;
+    background: #000;
+}

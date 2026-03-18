@@ -1,0 +1,19 @@
+{
+  "name": "ucnobi-ge",
+  "version": "1.0.0",
+  "description": "Anonymous Georgian chat website",
+  "main": "server.js",
+  "type": "commonjs",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "modules": "^0.4.0",
+    "socket.io": "^4.8.3"
+  }
+}

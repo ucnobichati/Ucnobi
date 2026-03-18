@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel - ucnobi.ge</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div id="admin-container">
+    <div id="admin-header">
+        <h1>ucnobi.ge Admin Panel</h1>
+        <div class="admin-actions">
+            <button id="start-matching-btn">Start Matching</button>
+            <button id="stop-matching-btn">Stop Matching</button>
+            <button id="refresh-btn">Refresh</button>
+            <button id="logout-btn">Logout</button>
+        </div>
+    </div>
+
+    <div id="admin-stats">
+        <div class="stat-box">
+            <h3>Online Users</h3>
+            <p id="online-count">0</p>
+        </div>
+
+        <div class="stat-box">
+            <h3>Active Chats</h3>
+            <p id="chat-count">0</p>
+        </div>
+
+        <div class="stat-box">
+            <h3>Waiting User</h3>
+            <p id="waiting-user">None</p>
+        </div>
+
+        <div class="stat-box">
+            <h3>Matching</h3>
+            <p id="matching-status">ON</p>
+        </div>
+    </div>
+
+    <div class="panel-section">
+        <h3>Connected Users</h3>
+        <div id="users-list"></div>
+    </div>
+
+    <div class="panel-section">
+        <h3>Active Chats</h3>
+        <div id="chats-list"></div>
+    </div>
+
+    <div class="panel-section">
+        <h3>Banned IPs</h3>
+        <div id="banned-list"></div>
+    </div>
+
+    <div class="panel-section">
+        <h3>Message Logs</h3>
+        <div id="messages-list"></div>
+    </div>
+
+    <div class="panel-section">
+        <h3>Images Sent</h3>
+        <div id="images-list" class="image-log-grid"></div>
+    </div>
+
+    <div class="panel-section">
+        <h3>Server Events</h3>
+        <div id="events-list"></div>
+    </div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
